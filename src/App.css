@@ -1,0 +1,101 @@
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px; /* separación entre tarjetas */
+}
+
+h1{
+  text-align: center;
+}
+/* CONTENEDOR DE CADA SECCIÓN */
+
+.lista-clientes-container {
+  display: flex;
+  justify-content: center;
+}
+
+.lista-clientes-wrapper {
+  width: 100%;
+  max-width: 380px;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.lista-clientes-wrapper:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* TITULOS */
+.lista-clientes-title {
+  text-align: center;
+  margin-bottom: 22px;
+  font-size: 1.7rem;
+  color: #111827;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* CARD */
+.cliente-card {
+  background: #ffffff;
+  padding: 18px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  border-left: 5px solid #3b82f6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+.cliente-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* NOMBRE / TÍTULO */
+.cliente-nombre {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+/* DATOS */
+.cliente-dato {
+  margin: 6px 0;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+.cliente-dato span {
+  font-weight: 600;
+  color: #111827;
+}
+
+/* IMAGEN */
+.img {
+  width: 100%;
+  margin-top: 12px;
+  border-radius: 12px;
+  object-fit: cover;
+  max-height: 200px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease;
+}
+
+.img:hover {
+  transform: scale(1.02);
+}
+
+/* TEXTO DE CARGA */
+.loading-text {
+  text-align: center;
+  padding: 12px;
+  color: #6b7280;
+  font-size: 1rem;
+}
